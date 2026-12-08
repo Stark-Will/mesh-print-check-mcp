@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mesh-print-check-mcp"
+version = "0.1.0"
+description = "Zero-dependency MCP server, CLI, and Blender 3.6+/4.x add-on for inspecting STL, OBJ, and GLB 3D meshes for printability and topology hygiene."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [{name = "WillStark"}]
+keywords = ["mcp", "3d-printing", "stl", "glb", "obj", "blender", "mesh", "geometry"]
+
+[project.urls]
+Homepage = "https://github.com/Stark-Will/mesh-print-check-mcp"
+Repository = "https://github.com/Stark-Will/mesh-print-check-mcp"
+"Online 3D Viewer" = "https://modelfy.art/online-viewer/stl"
+
+[project.scripts]
+mesh-print-check = "mesh_print_check.cli:main"
+mesh-print-check-mcp = "mesh_print_check.mcp_server:main"
+
+[tool.setuptools.packages.find]
+include = ["mesh_print_check*"]
