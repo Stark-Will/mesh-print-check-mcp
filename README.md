@@ -57,6 +57,12 @@ If you want to visually inspect `.STL` or `.GLB` files in the browser without op
 python3 -m unittest discover -s tests -v
 ```
 
+## Glama MCP Directory
+
+[![mesh-print-check-mcp MCP server](https://glama.ai/mcp/servers/Stark-Will/mesh-print-check-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Stark-Will/mesh-print-check-mcp)
+
+Browse this server's tools, check its quality score, or try it via MCP Inspector on the [Glama MCP server listing](https://glama.ai/mcp/servers/Stark-Will/mesh-print-check-mcp).
+
 ## License
 
 MIT © 2026 WillStark
