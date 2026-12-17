@@ -1,5 +1,7 @@
 # mesh-print-check-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-stark-will-mesh-print-check-mcp-4c244c70/badge.svg)](https://www.tensorblock.co/mcp/servers/github-stark-will-mesh-print-check-mcp-4c244c70)
+
 Zero-dependency **MCP server**, **CLI**, and **Blender 3.6 LTS / 4.x+ add-on** for auditing `.STL`, `.OBJ`, and `.GLB` 3D meshes before 3D printing or importing into game engines.
 
 Built specifically to catch the common topology issues found in single-image AI 3D outputs (such as meshes generated with [Modelfy 3D](https://modelfy.art/), Meshy, Tripo, or photogrammetry tools): open boundary holes, non-manifold edges, degenerate zero-area triangles, loose vertices, and meter-vs-millimeter scale mismatches.
